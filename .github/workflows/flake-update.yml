@@ -8,9 +8,9 @@ jobs:
       - name: Clone Repository
         uses: actions/checkout@v7
         with:
-          token: ${{ secrets.TEST_TOKEN }}
+          token: ${{ github.token }}
       - name: Install nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
         with:
           extra_nix_config: |-
             auto-optimise-store = true
@@ -47,9 +47,9 @@ jobs:
       - name: Clone Repository
         uses: actions/checkout@v7
         with:
-          token: ${{ secrets.TEST_TOKEN }}
+          token: ${{ github.token }}
       - name: Install nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
         with:
           extra_nix_config: |-
             auto-optimise-store = true
@@ -87,9 +87,9 @@ jobs:
       - name: Clone Repository
         uses: actions/checkout@v7
         with:
-          token: ${{ secrets.TEST_TOKEN }}
+          token: ${{ github.token }}
       - name: Install nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
         with:
           extra_nix_config: |-
             auto-optimise-store = true
@@ -113,9 +113,9 @@ jobs:
       - name: Clone Repository
         uses: actions/checkout@v7
         with:
-          token: ${{ secrets.TEST_TOKEN }}
+          token: ${{ github.token }}
       - name: Install nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
         with:
           extra_nix_config: |-
             auto-optimise-store = true
@@ -146,7 +146,7 @@ jobs:
       - name: Clone Repository
         uses: actions/checkout@v7
         with:
-          token: ${{ secrets.TEST_TOKEN }}
+          token: ${{ github.token }}
       - name: Restore flake.lock
         uses: actions/download-artifact@v8
         with:
@@ -176,9 +176,9 @@ jobs:
       - name: Clone Repository
         uses: actions/checkout@v7
         with:
-          token: ${{ secrets.TEST_TOKEN }}
+          token: ${{ github.token }}
       - name: Install nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
         with:
           extra_nix_config: |-
             auto-optimise-store = true
