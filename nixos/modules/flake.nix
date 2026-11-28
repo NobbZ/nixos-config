@@ -12,7 +12,7 @@
 }:
 # if the assertion fails that means we had a branchoff/release
 # We have to bump the version here and below for the stable branches
-assert lib.hasPrefix "26.11" lib.version; let
+assert lib.hasPrefix "27.05" lib.version; let
   base = "/etc/nixpkgs/channels";
   nixpkgsPath = "${base}/nixpkgs";
 
@@ -85,8 +85,8 @@ assert lib.hasPrefix "26.11" lib.version; let
       }
       (nixpkgsTarball "nixos-unstable")
       (nixpkgsTarball "nixos-unstable-small")
-      (nixpkgsTarball "nixos-26.05")
-      (nixpkgsTarball "nixos-26.05-small")
+      (nixpkgsTarball "nixos-26.11")
+      (nixpkgsTarball "nixos-26.11-small")
       {
         from = {
           id = "nixpkgs";
