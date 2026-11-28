@@ -106,6 +106,9 @@ in {
               {home = {inherit (config) username homeDirectory;};}
               {systemd.user.startServices = "sd-switch";}
               {news.display = "silent";}
+              # I am using unstable anyway, so every 6 months there will be
+              # roughly a week of complaints without this
+              {home.enableNixpkgsReleaseCheck = false;}
               inputs.sops-nix.homeManagerModules.sops
             ]
             ++ config.modules
