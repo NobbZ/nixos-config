@@ -214,11 +214,11 @@
         "nixpkgs-regression": "nixpkgs-regression"
       },
       "locked": {
-        "lastModified": 1795866889,
-        "narHash": "sha256-bLqRVIKEmt1lD+RhTYOsgM5FaHzFQTwtihImkL0wXh4=",
+        "lastModified": 1795897582,
+        "narHash": "sha256-LDhLSQSRu7T9zH9gP8pXEAn2nPu2jxhTjguBp0crPIs=",
         "owner": "nixos",
         "repo": "nix",
-        "rev": "a842a882af4e50b2da45ecd01f435f55be297db3",
+        "rev": "db565067731f12222be32699b46450c43d104cf6",
         "type": "github"
       },
       "original": {
@@ -396,11 +396,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795847574,
-        "narHash": "sha256-uLJ/a1bKIRidCRedgewNzv5H9zzBQ7DtocBSnX2HG+A=",
+        "lastModified": 1795931370,
+        "narHash": "sha256-qKNwlP4iYAYzKH9rWHbuvti01GbvuAMdXllt+2fFZdc=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "87c63f1ccdc71c4972673153d7e52c95cc5b6f3f",
+        "rev": "4ac6ff8189fb8db4d23157a411176153412194c7",
         "type": "github"
       },
       "original": {
@@ -466,11 +466,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795862025,
-        "narHash": "sha256-qsQOSSRlLZrTxREI8olOORwZMZaSV8bF8FFw7xirVkA=",
+        "lastModified": 1795929904,
+        "narHash": "sha256-JUNbm6opllINi1aXRV3PbHLOeepXwO7ZgSrM2PzHMMQ=",
         "owner": "wamserma",
         "repo": "flake-programs-sqlite",
-        "rev": "1ec265e55be66b8da06636dc7acb0d86a88e765c",
+        "rev": "0628975ffda5e43c001654d5930b518df57468c8",
         "type": "github"
       },
       "original": {
