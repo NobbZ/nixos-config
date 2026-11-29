@@ -37,7 +37,7 @@
   xdg.configFile."gtk-4.0/gtk.css".force = true;
 
   home.packages = builtins.attrValues {
-    inherit (pkgs) keybase-gui freerdp keepassxc nix-output-monitor discord;
+    inherit (pkgs) keybase-gui freerdp keepassxc nix-output-monitor discord rom;
     inherit (pkgs) obsidian signal-desktop;
     inherit (pkgs) gnome-tweaks;
   };

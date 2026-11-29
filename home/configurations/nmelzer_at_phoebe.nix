@@ -57,7 +57,7 @@ in {
   dconf.enable = true;
 
   home.packages = builtins.attrValues {
-    inherit (pkgs) keepassxc nix-output-monitor discord obsidian vscode slack;
+    inherit (pkgs) keepassxc nix-output-monitor discord obsidian vscode slack rom;
     inherit (config.nix) package;
     inherit (spkgs) switcher;
   };
