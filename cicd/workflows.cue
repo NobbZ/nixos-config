@@ -11,7 +11,7 @@ workflows: [_]: githubactions.#Workflow & {
 _cloneRepo: githubactions.#Step & {
 	name: "Clone Repository"
 	uses: "actions/checkout@v7"
-	with: token: "${{ secrets.TEST_TOKEN }}"
+	with: token: "${{ github.token }}"
 }
 
 _installCue: githubactions.#Step & {
@@ -22,7 +22,7 @@ _installCue: githubactions.#Step & {
 
 _installNix: githubactions.#Step & {
 	name: "Install nix"
-	uses: "cachix/install-nix-action@v31"
+	uses: "cachix/install-nix-action@v32"
 	with: {
 		extra_nix_config: """
 			auto-optimise-store = true
