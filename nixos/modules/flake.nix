@@ -12,7 +12,8 @@
 }:
 # if the assertion fails that means we had a branchoff/release
 # We have to bump the version here and below for the stable branches
-assert lib.hasPrefix "27.05" lib.version; let
+assert lib.hasPrefix "27.05" lib.version;
+let
   base = "/etc/nixpkgs/channels";
   nixpkgsPath = "${base}/nixpkgs";
 

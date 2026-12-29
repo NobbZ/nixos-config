@@ -101,7 +101,7 @@
 
     nix.url = "github:nixos/nix";
     nix.inputs.flake-parts.follows = "parts";
-    nix.inputs.nixpkgs.follows = "nixpkgs";
+    # nix.inputs.nixpkgs.follows = "nixpkgs";
 
     nix-gl.url = "github:nix-community/nixgl";
     nix-gl.inputs.nixpkgs.follows = "nixpkgs";

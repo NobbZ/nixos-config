@@ -40,11 +40,12 @@ let
   # (Taken from Niv for compatibility)
   mayOverride = name: path: let
     envVarName = "NPINS_OVERRIDE_${saneName}";
-    saneName = stringAsChars (c:
-      if (builtins.match "[a-zA-Z0-9]" c) == null
-      then "_"
-      else c)
-    name;
+    saneName =
+      stringAsChars (c:
+        if (builtins.match "[a-zA-Z0-9]" c) == null
+        then "_"
+        else c)
+      name;
     ersatz = builtins.getEnv envVarName;
   in
     if ersatz == ""
@@ -58,8 +59,11 @@ let
         else /. + builtins.getEnv "PWD" + "/${ersatz}"
       );
 
-  mkSource = name: spec: {pkgs ? null}:
-    assert spec ? type; let
+  mkSource = name: spec: {
+    pkgs ? null,
+  }:
+    assert spec ? type;
+    let
       # Unify across builtin and pkgs fetchers.
       # `fetchGit` requires a wrapper because of slight API differences.
       fetchers =
@@ -231,7 +235,9 @@ let
       );
 in
   mkFunctor (
-    {input ? ./sources.json}: let
+    {
+      input ? ./sources.json,
+    }: let
       data =
         if builtins.isPath input
         then
