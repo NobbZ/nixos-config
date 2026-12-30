@@ -84,8 +84,13 @@ in {
                     }
                     {
                       title = "Gitea";
-                      url = "https://gitea.mimas.internal.nobbz.dev";
-                      icon = "si:gitea";
+                      url = "https://git.nobbz.dev";
+                      icon = "si:forgejo";
+                    }
+                    {
+                      title = "Dawarich";
+                      url = "https://location.nobbz.dev";
+                      icon = "si:dawarich";
                     }
                     {
                       title = "Restic";

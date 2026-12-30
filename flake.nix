@@ -91,7 +91,7 @@
     # switcher.inputs.nixpkgs.follows = "nixpkgs";
     switcher.inputs.flake-parts.follows = "parts";
 
-    wrapper-manager.url = "git+https://codeberg.org/viperML/wrapper-manager";
+    wrapper-manager.url = "git+https://git.nobbz.dev/nobbz/wrapper-manager.git";
 
     parts.url = "github:hercules-ci/flake-parts";
     parts.inputs.nixpkgs-lib.follows = "nixpkgs";
