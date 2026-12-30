@@ -302,6 +302,11 @@ in {
             ];
           };
 
+          "git.nobbz.dev" = dag.entryBefore ["*.nobbz.dev"] {
+            identityFile = "~/.ssh/id_ed25519";
+            user = "forgejo";
+          };
+
           "*.nobbz.dev" = {
             identityFile = "~/.ssh/nobbz_dev";
             user = "root";
